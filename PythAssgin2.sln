@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.36227.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "PythAssgin2", "PythAssgin2.pyproj", "{D2ABAF86-B2A0-4A0A-AE59-F65BAC51239D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D2ABAF86-B2A0-4A0A-AE59-F65BAC51239D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D2ABAF86-B2A0-4A0A-AE59-F65BAC51239D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9302A8F4-3235-4DCC-9D07-8079AA5299CA}
+	EndGlobalSection
+EndGlobal
